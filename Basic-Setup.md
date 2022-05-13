@@ -12,4 +12,3 @@ DONE
 
 ![](https://circuits4you.com/wp-content/uploads/2016/05/arduino_bmp180.jpg)
 
-![file:///C:/Users/School%20Wayne/Pictures/Screenshots/Screenshot%20(436).png](file:///C:/Users/School%20Wayne/Pictures/Screenshots/Screenshot%20(436).png)
