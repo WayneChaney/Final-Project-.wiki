@@ -2,10 +2,10 @@ WIRES
 
 INSTRUCTIONS WIRE THE BMP180 TO CORDINATED WITH THE EXAMPLE 
 BMP180      ARDUINO R3
-VIN     ->   3.5V    
-GND     ->   GND
-SLC     ->   SLC
-SDA     ->   SDA
+* VIN     ->   3.5V    
+* GND     ->   GND
+* SLC     ->   SLC
+* SDA     ->   SDA
 DONE
 
 
