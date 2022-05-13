@@ -1,3 +1,12 @@
-Fire Breath
+   Fire Breath
+==
 
 ![](http://www.rsb.org.uk/images/blog/dragon-1.jpg)
+
+
+* **HE HOTTEST BREATH TEST GAME**
+* **INSTRUCTIONS**
+* **CHANGE THE DELAY TO 100000 => TO GIVE PEOPLE TIME**
+* **BLOW BREATH ON BMP180.**
+
+* **WHO EVER HAS THE HOTTEST BREATH WINS AND GOES AND BRUSHES THEIR TEETH.**
