@@ -13,12 +13,12 @@ research code and understand how it works.
 Spend another week getting material and making sure everything is ready to go.
 get tools and make sure the equipment is put together.
 
-**4/14/2022 **
+**4/14/2022**
 The sensor code needs to a clock at slower speeds in order to see the Temperture and Pressures
 If we can get that working then I can add the altitude 
 
 **5/1/2022**
-Get the LCD working in order to have the screen shown.
+Extra see if I can get the LCD working in order to have the output(Pressure,Temperture,Altitude) show on the screen.
  
 **5/8/2022**
-Extra time to go back and make sure everything is together, or if we get behind. 
+Extra time to Finish. 
